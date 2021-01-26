@@ -67,7 +67,7 @@ https://github.com/zeke/semantic-pull-requests
 - style: Style の修正
 - refactor: エラーが起きない範囲でより良いコードに変更
 - test: テストの改善
-- chore: src やテストに関連するファイルなど製品に関与しないモノの変更
+- chore: src やテストに関連するファイルなど製品に関与するモノの以外の変更
 
 参考：https://gist.github.com/joshbuchea/6f47e86d2510bce28f8e7f42ae84c716
 
