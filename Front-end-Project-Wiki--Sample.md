@@ -107,3 +107,4 @@ https://github.com/zeke/semantic-pull-requests
 
 # イシュー
 - タイトルは動詞にする
+  > 例）メニューを開くようにする
