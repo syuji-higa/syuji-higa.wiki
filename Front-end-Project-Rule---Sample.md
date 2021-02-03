@@ -14,7 +14,7 @@
 - フックスプリクト: [lint-staged](https://github.com/okonet/lint-staged) + [husky](https://typicode.github.io/husky/#/)
 
 # コマンド一覧
-```
+```sh
 # インストール
 npm ci
 
@@ -26,7 +26,7 @@ npm run build
 ```
 
 # 主要ディレクトリ構成
-```
+```sh
 -- dist # ビルド時の出力フォルダ
 |- public # 静的ファイルのフォルダ
 |- src -- pages # ページコンポーネント
