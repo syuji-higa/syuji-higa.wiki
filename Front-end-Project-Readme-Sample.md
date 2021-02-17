@@ -74,7 +74,7 @@ npm run build
 ## JavaScript
 - 早期リターンはワンライナーにしない
   > 例）
-  > ```
+  > ```ts
   > if(flag) {
   >   return
   > }
