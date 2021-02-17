@@ -71,6 +71,15 @@ npm run build
   > 例）`/assets/images/main-visual.jpg`
 - モバイルファーストにスタイリングする
 
+## JavaScript
+- 早期リターンはワンライナーにしない
+  > 例）
+  > ```
+  > if(flag) {
+  >   return
+  > }
+  > ```
+
 ## アノテーションコメント
 - TODO: 次期リリースまでに対応すべき箇所
 - FIXME: 既知の不具合があり修正すべき箇所
